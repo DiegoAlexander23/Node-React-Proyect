@@ -1,0 +1,217 @@
+/* --- LOGIN FORMAL Y CENTRADO --- */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3f4f6; /* Gris muy suave de fondo */
+}
+
+.login-card {
+  background-color: #ffffff;
+  padding: 40px;
+  width: 100%;
+  max-width: 380px;
+  border-radius: 4px; /* Bordes menos redondeados = más formal */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06); /* Sombra sutil */
+  border: 1px solid #e5e7eb;
+}
+
+.login-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  text-align: center;
+}
+
+.login-card p {
+  font-size: 14px;
+  color: #6b7280;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-card input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+  background-color: #f9fafb;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #2563eb; /* Azul formal al hacer clic */
+  background-color: #fff;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #111827; /* Negro/Gris muy oscuro para el botón */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.login-card button:hover {
+  background-color: #374151;
+}
+
+/* Botón de Logout dentro del Dashboard */
+.boton-logout {
+  background-color: transparent;
+  color: #ef4444;
+  border: 1px solid #ef4444;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.boton-logout:hover {
+  background-color: #fef2f2;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.contenedor {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* --- HEADER DEL DASHBOARD --- */
+.header-app {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 30px;
+}
+
+.header-app h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+/* --- FORMULARIO DE REGISTRO --- */
+.formulario {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 40px;
+}
+
+.formulario h2 {
+  font-size: 16px;
+  color: #374151;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Layout de inputs en línea */
+.inputs-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.formulario input {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.formulario button {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.formulario button:hover {
+  background-color: #1d4ed8;
+}
+
+/* --- GRID DE USUARIOS --- */
+.usuarios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.card-paciente {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+
+.card-paciente:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-paciente p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.card-paciente strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+/* --- ACCIONES DENTRO DE LA CARD --- */
+.grupo-botones {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.grupo-botones button {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  border: 1px solid #d1d5db;
+  background: white;
+  color: #374151;
+}
+
+.grupo-botones .boton-eliminar {
+  color: #dc2626;
+  border-color: #fca5a5;
+}
+
+.grupo-botones .boton-eliminar:hover {
+  background-color: #fef2f2;
+}
