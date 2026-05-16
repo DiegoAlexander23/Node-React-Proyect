@@ -1,6 +1,7 @@
 const express = require('express');
 const app = express();
 const cors = require('cors');
+const DashboardRouter=require("./routers/dashboardRouther")
 
 // Carga la conexión configurada (sea Mongo o MySQL)
 require('./database/connection'); 
@@ -17,6 +18,7 @@ app.get('/', (req, res) => {
 
 app.use('/users', usersRouter); 
 app.use('/auth', authRouter);
+app.use('/dashboard', DashboardRouter)
 
 // CONFIGURACIÓN PARA MONGO DB 
 /*

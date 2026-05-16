@@ -18,9 +18,7 @@ function App() {
   const API_AUTH = "http://localhost:3000/auth";
   const API_USERS = "http://localhost:3000/users";
 
-  // ==========================================
-  // 🔐 LÓGICA DE LOGIN
-  // ==========================================
+
   const manejarLogin = async (e) => {
     e.preventDefault();
     try {
@@ -47,9 +45,6 @@ function App() {
     setToken(null);
   };
 
-  // ==========================================
-  // 👥 LÓGICA DE USUARIOS (Lo que ya funcionaba)
-  // ==========================================
   const obtenerUsuarios = async () => {
     try {
       const respuesta = await fetch(API_USERS);
@@ -82,11 +77,6 @@ function App() {
     setNombre(""); setApellido(""); setEmail(""); setTelefono("");
   };
 
-  // ==========================================
-  // 🖼️ RENDERIZADO
-  // ==========================================
-
-  // PANTALLA 1: LOGIN (Si no hay token)
   if (!token) {
   return (
     <div className="login-container">
@@ -111,7 +101,6 @@ function App() {
   );
 }
 
-  // PANTALLA 2: SISTEMA (Si ya está logueado)
   return (
   <div className="contenedor">
     <header className="header-app">
@@ -121,7 +110,7 @@ function App() {
 
     <section className="formulario">
       <h2>Registro de Usuario</h2>
-      <div className="inputs-group"> {/* 👈 Nuevo contenedor */}
+      <div className="inputs-group"> {/* Nuevo contenedor */}
         <input type="text" placeholder="Nombre" value={nombre} onChange={(e) => setNombre(e.target.value)} />
         <input type="text" placeholder="Apellido" value={apellido} onChange={(e) => setApellido(e.target.value)} />
         <input type="email" placeholder="Correo electrónico" value={email} onChange={(e) => setEmail(e.target.value)} />

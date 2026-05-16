@@ -1,6 +1,4 @@
 const UserService = require('../services/userService')
-const mongoose = require('mongoose');
-
 const userService = new UserService
 
 exports.getAllUsers = async (req, res) => {
